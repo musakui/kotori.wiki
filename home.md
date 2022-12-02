@@ -1,0 +1,1 @@
+kotori aims to be a minimal ActivityPub implementation for individuals
